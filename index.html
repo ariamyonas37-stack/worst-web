@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>THE WORST WEBSITE EVER</title>
+
+<style>
+body {
+    margin: 0;
+    overflow-x: hidden;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive;
+    background: linear-gradient(45deg, red, orange, yellow, lime, blue, purple, pink);
+    background-size: 500% 500%;
+    animation: rainbow 4s infinite;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h1 {
+    color: yellow;
+    font-size: 65px;
+    animation: bounce 1s infinite;
+    text-shadow: 5px 5px red;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-25px); }
+}
+
+.box {
+    background: hotpink;
+    border: 10px dashed lime;
+    margin: 30px;
+    padding: 25px;
+}
+
+button {
+    background: cyan;
+    color: red;
+    border: 5px dotted purple;
+    padding: 20px;
+    font-size: 22px;
+    animation: wiggle 0.5s infinite;
+}
+
+@keyframes wiggle {
+    0% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+    100% { transform: rotate(-5deg); }
+}
+
+.flying {
+    position: fixed;
+    font-size: 45px;
+    animation: fly 7s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fly {
+    0% { left: -100px; transform: rotate(0deg); }
+    100% { left: 110%; transform: rotate(720deg); }
+}
+
+.spin {
+    display: inline-block;
+    font-size: 55px;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.marquee {
+    background: black;
+    color: lime;
+    font-size: 30px;
+    padding: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.marquee span {
+    display: inline-block;
+    animation: slide 8s linear infinite;
+}
+
+@keyframes slide {
+    from { transform: translateX(100vw); }
+    to { transform: translateX(-100%); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="marquee">
+<span>🚨 WELCOME TO THE WORST WEBSITE EVER 🚨</span>
+</div>
+
+<h1>💀 HELLO WORLD 💀</h1>
+
+<div class="flying" style="top:20%; animation-delay:0s;">🚀</div>
+<div class="flying" style="top:40%; animation-delay:2s;">🤡</div>
+<div class="flying" style="top:65%; animation-delay:4s;">🌈</div>
+<div class="flying" style="top:80%; animation-delay:1s;">💩</div>
+
+<div class="box">
+<h2>WHY ARE YOU HERE???</h2>
+<p>THIS WEBSITE IS A DISASTER.</p>
+<p>THE COLORS ARE EVERYWHERE!</p>
+
+<span class="spin">⭐</span>
+<span class="spin">💀</span>
+<span class="spin">🔥</span>
+
+<br><br>
+
+<button onclick="alert('YOU HAVE BEEN PRANKED 😂')">
+CLICK ME!!!
+</button>
+</div>
+
+<h1>OUR TERRIBLE FEATURES</h1>
+
+<p>🌈 TOO MANY COLORS</p>
+<p>💥 UGLY DESIGN</p>
+<p>🔥 CRAZY ANIMATIONS</p>
+<p>🤡 ZERO PURPOSE</p>
+
+<button onclick="document.body.style.background =
+'linear-gradient(90deg, red, yellow, lime, cyan, blue, magenta)'">
+CHANGE COLORS
+</button>
+
+<button onclick="document.getElementById('secret').innerHTML =
+'🎉 YOU FOUND NOTHING!!! 🎉'">
+SECRET BUTTON
+</button>
+
+<h1 id="secret">?????</h1>
+
+<div class="marquee">
+<span>THANK YOU FOR VISITING THIS DISASTER!!! 🤣🤣🤣</span>
+</div>
+
+</body>
+</html>
