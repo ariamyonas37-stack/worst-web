@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CHAOS</title>
+<style>
+body {
+ background: linear-gradient(red, purple, yellow);
+ text-align:center;
+ font-family:Comic Sans MS;
+ overflow-x:hidden;
+}
+h1 {
+ color:lime;
+ font-size:65px;
+ animation: bounce 1s infinite;
+}
+@keyframes bounce {
+ 50% {transform:translateY(-25px);}
+}
+nav a {
+ background:cyan;
+ color:red;
+ padding:15px;
+ margin:10px;
+ display:inline-block;
+}
+.flying {
+ position:fixed;
+ font-size:50px;
+ animation: fly 6s linear infinite;
+}
+@keyframes fly {
+ from {left:-100px; transform:rotate(0deg);}
+ to {left:110%; transform:rotate(720deg);}
+}
+button {
+ padding:20px;
+ background:hotpink;
+ font-size:25px;
+}
+</style>
+</head>
+<body>
+<h1>💥 TOTAL CHAOS 💥</h1>
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT</a>
+<a href="chaos.html">CHAOS</a>
+</nav>
+
+<div class="flying" style="top:30%">🚀</div>
+<div class="flying" style="top:60%;animation-delay:2s">🤡</div>
+<div class="flying" style="top:80%;animation-delay:3s">💩</div>
+
+<h2>WELCOME TO THE CHAOS!</h2>
+<h1>🌈💀🔥</h1>
+
+<button onclick="document.body.style.background =
+['red','blue','lime','hotpink','orange','purple']
+[Math.floor(Math.random()*6)]">
+CHANGE THE BACKGROUND
+</button>
+
+<br><br>
+
+<button onclick="alert('YOU HAVE UNLOCKED NOTHING!!!')">
+SECRET BUTTON
+</button>
+
+<h1>HAHAHAHA 😂</h1>
+</body>
+</html>
+  
